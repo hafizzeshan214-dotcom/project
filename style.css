@@ -1,0 +1,29 @@
+
+:root{color-scheme:light;--bg:#f3f8f2;--card:#fff;--ink:#16301f;--green:#1f6b3f;--pot:#b4532a;--line:#c5d8c6;--err:#b3261e}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f1c14;--card:#182a1e;--ink:#e6f2e7;--green:#5cbf84;--pot:#e8916a;--line:#33503c;--err:#ff9a92}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Georgia,serif}
+header,main,footer{max-width:760px;margin:auto;padding:20px}
+nav a{color:var(--green);margin-right:16px}
+h1{font-size:2.3rem;margin:24px 0 4px;color:var(--green)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.plant img{display:block;width:100%;height:220px;object-fit:cover}
+.plant{text-align:center;background:var(--card);border-top:5px solid var(--pot);padding:12px}
+form{background:var(--card);border:1px solid var(--line);padding:20px}
+label{display:block;margin-top:12px;font-weight:bold}
+input,select,textarea{width:100%;padding:9px;font:inherit;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+small{color:var(--err);display:block;min-height:1.2em}
+button{background:var(--green);color:var(--card);border:0;padding:12px 24px;font:inherit;cursor:pointer}
+#result{font-weight:bold;color:var(--green)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px;padding:28px;border-radius:14px;border-top:6px solid var(--green)}
+form>p,form>button,.f.address{grid-column:1/-1}
+label{margin-top:8px;margin-bottom:4px;font-size:.95rem}
+input,select,textarea{border-radius:8px;padding:11px}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--green);outline-offset:1px}
+form>p{margin:6px 0}
+#total{font-size:1.6rem;font-weight:bold;color:var(--pot)}
+button{border-radius:8px;font-size:1.1rem;font-weight:bold}
+@media(max-width:560px){form{grid-template-columns:1fr}.f{grid-column:1/-1}}
+table{width:100%;border-collapse:collapse;background:var(--card);font-size:.9rem}
+th,td{border:1px solid var(--line);padding:8px;text-align:left}
+nav a.on{font-weight:bold;text-decoration:none}
